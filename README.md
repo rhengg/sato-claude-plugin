@@ -5,7 +5,7 @@ Manage your [Sato Player](https://satoplayer.com) account from Claude Code. You 
 ## Install
 
 ```
-/plugin marketplace add <org>/sato-claude-plugin
+/plugin marketplace add rhengg/sato-claude-plugin
 /plugin install sato-player@sato
 ```
 
