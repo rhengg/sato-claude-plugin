@@ -1,0 +1,23 @@
+{
+  "name": "sato-player",
+  "displayName": "Sato Player",
+  "version": "1.0.0",
+  "description": "Manage your Sato Player videos, players, embed codes and plan usage from Claude.",
+  "author": {
+    "name": "Sato Player",
+    "url": "https://satoplayer.com"
+  },
+  "homepage": "https://satoplayer.com",
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "video-player",
+    "embed",
+    "video-hosting",
+    "streaming"
+  ],
+  "documentationUrl": "https://www.satoplayer.com/documentation/connecting-sato-player-to-your-ai-assistant",
+  "supportUrl": "https://www.satoplayer.com/contact-us",
+  "privacyPolicyUrl": "https://satoplayer.com/privacy-policy",
+  "termsOfServiceUrl": "https://satoplayer.com/terms-of-service"
+}

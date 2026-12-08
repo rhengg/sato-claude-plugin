@@ -1,0 +1,15 @@
+{
+  "name": "sato",
+  "description": "Official Sato Player plugins for Claude Code.",
+  "owner": {
+    "name": "Sato Player",
+    "url": "https://satoplayer.com"
+  },
+  "plugins": [
+    {
+      "name": "sato-player",
+      "source": "./",
+      "description": "Manage your Sato Player videos, players, embed codes and plan usage from Claude."
+    }
+  ]
+}
