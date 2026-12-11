@@ -15,13 +15,13 @@ Deleting a video is **permanent**. Its files are removed, and anything that play
 ## 2. Check where it's used
 
 - Call `list_players`, then `get_player` for each player.
-- A player uses the video if any source `url` equals the video's `playback_url`, `hls_url` or one of its `transcoded_urls`.
+- A player uses the video if any source's video address equals the video's `playback_url`, `hls_url` or one of its `transcoded_urls`.
 - Report every player that uses it. Say whether it's that player's **only** source, because that player will then play nothing.
 - The video may also be linked directly from outside Sato, which you can't check. Mention it.
 
 ## 3. Confirm
 
-Ask for explicit confirmation that names the video, its size and the affected players, for example: *"Delete **Launch video** (`<id>`, 240 MB)? The **Homepage hero** player uses it and will have no video. This can't be undone."*
+Ask for explicit confirmation that names the video, its size and the affected players, for example: *"Delete **Launch video** (`<id>`, 240 MB)? The **Hero banner** player uses it and will have no video. This can't be undone."*
 
 Offer to remove or replace the source in the affected players first, using the `player-sources` skill. For several videos, list them all in one confirmation.
 

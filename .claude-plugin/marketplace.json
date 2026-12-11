@@ -2,8 +2,7 @@
   "name": "sato",
   "description": "Official Sato Player plugins for Claude Code.",
   "owner": {
-    "name": "Sato Player",
-    "url": "https://satoplayer.com"
+    "name": "Sato Player"
   },
   "plugins": [
     {

@@ -1,7 +1,7 @@
 {
   "name": "sato-player",
   "displayName": "Sato Player",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Manage your Sato Player videos, players, embed codes and plan usage from Claude.",
   "author": {
     "name": "Sato Player",

@@ -15,7 +15,7 @@ You cannot upload file bytes yourself. The user uploads the file, and you handle
 4. Pick the player:
    - New: `create_player` with a name, plus an optional partial config (see the `player-styling` skill).
    - Existing: `list_players`, then pick one.
-5. Call `add_player_source` with the video URL:
+5. Call `add_player_source` with the video address:
    - Use `hls_url` with `media_type: application/x-mpegURL` when the video has been transcoded.
    - Otherwise use `playback_url` with the file's MIME type, such as `video/mp4`.
 6. Call `get_player_embed_code` and show the user the `iframe_html` snippet and the `embed_url`.

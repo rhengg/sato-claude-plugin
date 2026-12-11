@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.3 (2026-12-11)
+
+- Reworded the skills to describe player sources by their video address. Renamed two example player names.
+- Removed the owner's website from the marketplace listing.
+
 ## 1.0.2 (2026-12-11)
 
 - Renamed the example React component's prop in the `embed-player` skill from `embedUrl` to `src`.

@@ -6,7 +6,7 @@ description: Embed a Sato Player video player into a website or app, such as pla
 # Embed a Sato player
 
 1. Find the player with `list_players` and call `get_player_embed_code`. It returns `embed_url`, `iframe_html`, `width` and `height`.
-2. Always start from `iframe_html` and `embed_url`. Never build the embed URL yourself.
+2. Always start from `iframe_html` and `embed_url`. Never build the embed link yourself.
 3. Adapt the snippet to the user's stack. If you are working in their codebase, look at how the project builds components first and match it.
 
 ## Responsive embed

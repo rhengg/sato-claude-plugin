@@ -26,7 +26,7 @@ description: Find and look up Sato Player videos and players, such as searching 
   - Name, `version` and `aspect_ratio`.
   - `embed_url`.
   - The full `config`.
-  - `sources`, each with `id`, `url`, `media_type`, `transcripts` and `transcoded_urls`.
+  - `sources`, each with an `id`, the video address, `media_type`, `transcripts` and `transcoded_urls`.
 
 ## Presenting results
 
@@ -37,6 +37,6 @@ description: Find and look up Sato Player videos and players, such as searching 
 - Put IDs in code formatting so the user can copy them.
 - To find which players use a video:
   1. Call `get_player` for each player.
-  2. Match its source URLs against the video's `playback_url`, `hls_url` and `transcoded_urls`.
+  2. Match its source addresses against the video's `playback_url`, `hls_url` and `transcoded_urls`.
 
 These tools only read data. Video and player tools need an active subscription. If that's the problem, point the user to the Sato dashboard.

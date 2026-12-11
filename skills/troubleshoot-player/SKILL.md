@@ -12,12 +12,12 @@ Work through the checks in order and stop at the first cause you find. These che
 3. **Player exists:** find it with `list_players`. If it's missing, it may have been deleted, and embeds using its ID will no longer work. Offer to create a new player and give the user the new embed code.
 4. **Sources:** call `get_player`.
    - No sources means nothing to play. Add one (see the `publish-video` skill).
-   - For each source, check that `media_type` matches the URL:
+   - For each source, check that `media_type` matches the address:
      - HLS playlist (m3u8) → `application/x-mpegURL`
      - MP4 file → `video/mp4`
      - WebM file → `video/webm`
      - A mismatch often causes a black screen. Fix it with `update_player_source`.
-   - If a source URL belongs to a Sato video, match it against `list_videos` and check that the video still exists. A deleted video leaves a broken source.
+   - If a source address belongs to a Sato video, match it against `list_videos` and check that the video still exists. A deleted video leaves a broken source.
 5. **Processing:** call `get_video`.
    - If the source uses `hls_url` but transcoding hasn't finished, switch to `playback_url` until it has.
    - Missing captions: check `transcript_url` and the source's `transcripts` (see the `captions` skill).

@@ -28,7 +28,7 @@ Show a table for each group, with name, ID, size and created date, and the total
 
 - Get explicit confirmation listing the exact items, for example "Delete these 4 videos: …?". Then call `delete_video` or `delete_player` one item at a time.
 - Deleting is permanent:
-  - Deleting a video breaks any external page that links to its URL directly.
+  - Deleting a video breaks any external page that links to it directly.
   - Deleting a player breaks every embed that uses it. Warn about this even for players that look unused, because they may be embedded on a website.
 - Afterwards, call `get_usage` again and report the new storage figure.
 

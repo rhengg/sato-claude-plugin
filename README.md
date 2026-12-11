@@ -13,7 +13,7 @@ Then run `/mcp`, choose **sato**, and pick **Authenticate**. Your browser opens 
 
 ## What's included
 
-- **MCP server `sato`**: connects to Sato's hosted MCP server at `https://api.satoplayer.com/mcp`. It provides tools for videos (list, get, upload URL, confirm upload, captions, transcoding, delete), players (list, get, create, update, sources, version, embed code, delete) and usage (current usage, bandwidth history, subscription).
+- **MCP server `sato`**: connects to Sato's hosted MCP server at `https://api.satoplayer.com/mcp`. It provides tools for videos (list, get, upload link, confirm upload, captions, transcoding, delete), players (list, get, create, update, sources, version, embed code, delete) and usage (current usage, bandwidth history, subscription).
 - **Skills**
   - `browse-library`: search and look up videos and players, and see which players use a video.
   - `player-sources`: add, replace, update or remove the videos in a player.
@@ -61,10 +61,6 @@ The server is also listed in the [Official MCP Registry](https://registry.modelc
 - Contact: https://www.satoplayer.com/contact-us
 - Privacy policy: https://satoplayer.com/privacy-policy
 - Terms: https://satoplayer.com/terms-of-service
-
-## Changelog
-
-See [CHANGELOG.md](CHANGELOG.md) for what changed in each version.
 
 ## License
 

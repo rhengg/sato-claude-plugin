@@ -18,7 +18,7 @@ Use `create_player` for a new player, or `update_player` with the `player_id` fr
 | "white icons", "rounded corners" | `playerstyle: { icon_color: "#FFFFFF", player_corner_radius: "12px" }` |
 | "vertical / square video" | `aspect_ratio: "9:16"` or `"1:1"` (the default is `"16:9"`) |
 | "title / description" | `videotitle`, `videodescription` |
-| "thumbnail / logo" | `playerThumbnailImageUrl`, `playerBrandingImageUrl` (image URLs), with `thumbnail` / `branding` set to `true` in `playercontrol` |
+| "thumbnail / logo" | `playerThumbnailImageUrl`, `playerBrandingImageUrl` (image addresses), with `thumbnail` / `branding` set to `true` in `playercontrol` |
 
 Other `playercontrol` keys: `video_frame`, `playpause`, `center_playpause`, `time_stamp`, `video_name`, `settings_menu`, `back_button`, `gradient`, `osd_auto_hide`, `scrubber`.
 

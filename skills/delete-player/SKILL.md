@@ -29,7 +29,7 @@ If the user mainly wants the content gone from a page, offer the alternatives be
 
 ## 3. Confirm
 
-Ask for explicit confirmation that names the player, for example: *"Delete player **Homepage hero** (`<id>`)? Embeds using it will stop working. This can't be undone."*
+Ask for explicit confirmation that names the player, for example: *"Delete player **Hero banner** (`<id>`)? Embeds using it will stop working. This can't be undone."*
 
 Only a clear yes counts. If the user deletes several players at once, list them all in one confirmation.
 
@@ -43,7 +43,7 @@ Only a clear yes counts. If the user deletes several players at once, list them 
 
 Only offer this if the user wants to free storage.
 
-1. For each source, find the matching video in `list_videos`. A source matches when its URL is the video's `playback_url`, `hls_url` or one of its `transcoded_urls`.
+1. For each source, find the matching video in `list_videos`. A source matches when its address is the video's `playback_url`, `hls_url` or one of its `transcoded_urls`.
 2. Keep only videos that **no other player** uses. Check with `get_player` on the remaining players, or reuse the `library-cleanup` approach.
 3. List those videos with their sizes.
 4. Ask for a **separate** confirmation, then call `delete_video` for each one.

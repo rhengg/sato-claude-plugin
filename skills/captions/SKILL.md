@@ -13,7 +13,7 @@ Both features run in the background and depend on the user's plan.
 2. If `transcript_url` is already set, skip to step 4.
 3. Call `generate_transcript` with the `video_id`, and tell the user that generation can take a few minutes. Later, call `get_video` again. The captions are ready once `transcript_url` is set.
 4. To show the captions in a player:
-   - Find the player and source with `get_player`. The source is the one whose `url` is this video's `playback_url` or `hls_url`.
+   - Find the player and source with `get_player`. The source is the one whose video address is this video's `playback_url` or `hls_url`.
    - Call `update_player_source` with `transcripts: { "<language code>": "<transcript_url>" }`, for example `{ "en": "..." }`. Ask for the language if it isn't clear.
    - Make sure the `caption` key in the player's `premium` settings is on if the plan includes it (see the `player-styling` skill).
 
@@ -22,7 +22,7 @@ Both features run in the background and depend on the user's plan.
 1. Call `get_video`. If `hls_url` is set, the video is already transcoded.
 2. Otherwise, call `generate_transcode`, then check `get_video` later. The video is done once `hls_url` is set.
 3. Switch each player that uses this video:
-   - Call `update_player_source` with `url: <hls_url>` and `media_type: application/x-mpegURL`.
+   - Call `update_player_source`, setting the source's video address to the `hls_url` and `media_type` to `application/x-mpegURL`.
    - If the video has `transcoded_urls`, pass them as `transcoded_urls`.
 
 ## Notes
