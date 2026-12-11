@@ -23,7 +23,7 @@ Unless the user wants a fixed size, make the player scale with its container. Us
 
 ## Per platform
 
-- **React / Next:** write a small `SatoPlayer` component that takes an `src` prop and an optional `aspectRatio` prop. Use JSX attribute names (`allowFullScreen`, a `style` object). In the Next App Router it can stay a server component, because an iframe needs no client JS.
+- **React / Next:** write a small `SatoPlayer` component that takes a `src` prop and an optional `aspectRatio` prop. Use JSX attribute names (`allowFullScreen`, a `style` object). In the Next App Router it can stay a server component, because an iframe needs no client JS.
 - **Vue / Svelte:** use the same markup in the template, with `src` as a prop.
 - **WordPress:** use a Custom HTML block and paste the responsive snippet.
 - **Webflow:** add an Embed element and paste the snippet. Give the parent element a width.
