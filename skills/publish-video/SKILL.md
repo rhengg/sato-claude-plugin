@@ -9,11 +9,7 @@ You cannot upload file bytes yourself. The user uploads the file, and you handle
 
 ## Steps
 
-1. **New file?** Call `create_video_upload_url` with the file name. Give the user the `upload_url` and `form_fields` from the result, and tell them how to upload it. A multipart POST works, for example:
-   ```bash
-   curl -X POST "<upload_url>" -F "<field>=<value>" ... -F "file=@<path>"
-   ```
-   Put every entry of `form_fields` before `file`. Then wait for the user to say the upload is done.
+1. **New file?** Call `create_video_upload_url` with the file name. Give the user the `upload_url` and `form_fields` from the result. Explain that the upload is a multipart form POST to `upload_url` that sends every entry of `form_fields` first and the video as the last field, named `file`, using whatever tool they prefer. Then wait for the user to say the upload is done.
 2. Call `confirm_video_upload` with the `key` from step 1. Ask the user whether they want adaptive streaming (`transcode`) and captions (`use_caption`). Both depend on their plan.
 3. **Existing video?** Find it with `list_videos` (use `query` to search by name), then call `get_video`.
 4. Pick the player:
@@ -27,5 +23,5 @@ You cannot upload file bytes yourself. The user uploads the file, and you handle
 ## Notes
 
 - Transcoding and captions run in the background. Check `get_video` for their status. You can add the source with `playback_url` right away and swap in `hls_url` later with `update_player_source`.
-- Video and player tools need an active Sato subscription. If a tool reports there isn't one, point the user to https://app.satoplayer.com.
+- Video and player tools need an active Sato subscription. If a tool reports there isn't one, point the user to the Sato dashboard.
 - If a write tool fails with `insufficient_scope`, the connection is read-only. The user needs to reconnect and grant write access.

@@ -21,7 +21,7 @@ Deleting a video is **permanent**. Its files are removed, and anything that play
 
 ## 3. Confirm
 
-Ask for explicit confirmation that names the video, its size and the affected players, for example: *"Delete **launch.mp4** (`<id>`, 240 MB)? The **Homepage hero** player uses it and will have no video. This can't be undone."*
+Ask for explicit confirmation that names the video, its size and the affected players, for example: *"Delete **Launch video** (`<id>`, 240 MB)? The **Homepage hero** player uses it and will have no video. This can't be undone."*
 
 Offer to remove or replace the source in the affected players first, using the `player-sources` skill. For several videos, list them all in one confirmation.
 
@@ -34,4 +34,4 @@ Offer to remove or replace the source in the affected players first, using the `
 ## Errors
 
 - `insufficient_scope`: the connection is read-only. The user needs to reconnect Sato and grant write access.
-- A subscription error: video tools need an active plan. Point the user to https://app.satoplayer.com.
+- A subscription error: video tools need an active plan. Point the user to the Sato dashboard.

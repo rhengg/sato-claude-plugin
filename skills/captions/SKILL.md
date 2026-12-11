@@ -15,7 +15,7 @@ Both features run in the background and depend on the user's plan.
 4. To show the captions in a player:
    - Find the player and source with `get_player`. The source is the one whose `url` is this video's `playback_url` or `hls_url`.
    - Call `update_player_source` with `transcripts: { "<language code>": "<transcript_url>" }`, for example `{ "en": "..." }`. Ask for the language if it isn't clear.
-   - Make sure the player's `premium.caption` setting is on if the plan includes it (see the `player-styling` skill).
+   - Make sure the `caption` key in the player's `premium` settings is on if the plan includes it (see the `player-styling` skill).
 
 ## Adaptive streaming (HLS)
 
@@ -28,5 +28,5 @@ Both features run in the background and depend on the user's plan.
 ## Notes
 
 - Treat whether `transcript_url` and `hls_url` are set as the reliable sign of completion. Status strings vary, for example `requested`, `processing` or `onprogress`.
-- If a tool says the plan lacks the feature, tell the user which feature it is and point them to https://app.satoplayer.com to upgrade. Don't retry.
+- If a tool says the plan lacks the feature, tell the user which feature it is and point them to the Sato dashboard to upgrade. Don't retry.
 - Requesting either feature on many videos can count against plan limits, so confirm the list with the user before running bulk requests.

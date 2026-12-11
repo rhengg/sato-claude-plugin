@@ -1,6 +1,6 @@
 ---
 name: embed-player
-description: Embed a Sato Player video player into a website or app, such as plain HTML, React, Next.js, Vue, Svelte, WordPress, Webflow, Shopify or Squarespace, including responsive sizing. Use when the user wants to put a Sato player on a page or add it to their codebase.
+description: Embed a Sato Player video player into a website or app, such as plain HTML, React, Next, Vue, Svelte, WordPress, Webflow, Shopify or Squarespace, including responsive sizing. Use when the user wants to put a Sato player on a page or add it to their codebase.
 ---
 
 # Embed a Sato player
@@ -23,7 +23,7 @@ Unless the user wants a fixed size, make the player scale with its container. Us
 
 ## Per platform
 
-- **React / Next.js:** write a small `SatoPlayer` component that takes an `embedUrl` prop and an optional `aspectRatio` prop. Use JSX attribute names (`allowFullScreen`, a `style` object). In the Next.js App Router it can stay a server component, because an iframe needs no client JS.
+- **React / Next:** write a small `SatoPlayer` component that takes an `embedUrl` prop and an optional `aspectRatio` prop. Use JSX attribute names (`allowFullScreen`, a `style` object). In the Next App Router it can stay a server component, because an iframe needs no client JS.
 - **Vue / Svelte:** use the same markup in the template, with `embedUrl` as a prop.
 - **WordPress:** use a Custom HTML block and paste the responsive snippet.
 - **Webflow:** add an Embed element and paste the snippet. Give the parent element a width.
@@ -31,6 +31,6 @@ Unless the user wants a fixed size, make the player scale with its container. Us
 
 ## Notes
 
-- Autoplay only works in browsers when the player is also muted. If the user wants autoplay, set `playersettings.muted: true` too (see the `player-styling` skill).
+- Autoplay only works in browsers when the player is also muted. If the user wants autoplay, set `muted: true` inside `playersettings` too (see the `player-styling` skill).
 - Always include a meaningful iframe `title`, for accessibility.
 - If the player has no sources, the embed shows nothing. Check `get_player` and add a source first (see the `publish-video` skill).

@@ -13,7 +13,7 @@ A **source** is a video URL inside a player. Start with `get_player` to see the 
 |---|---|---|
 | Sato video, transcoded | its `hls_url` | `application/x-mpegURL` |
 | Sato video, not transcoded | its `playback_url` | `video/mp4` (or the file's real type, such as `video/webm`) |
-| External link | as given | match the extension: `.m3u8` → `application/x-mpegURL`, `.mp4` → `video/mp4`, `.webm` → `video/webm` |
+| External link | as given | match the file type: HLS playlist (m3u8) → `application/x-mpegURL`, MP4 → `video/mp4`, WebM → `video/webm` |
 
 To find a Sato video's URLs, use `list_videos` and `get_video` (see the `browse-library` skill).
 

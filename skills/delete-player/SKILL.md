@@ -51,4 +51,4 @@ Only offer this if the user wants to free storage.
 ## Errors
 
 - `insufficient_scope`: the connection is read-only. The user must reconnect Sato and grant write access.
-- A subscription error: player tools need an active plan. Point the user to https://app.satoplayer.com.
+- A subscription error: player tools need an active plan. Point the user to the Sato dashboard.

@@ -14,5 +14,5 @@ description: Report Sato Player plan usage, such as bandwidth, storage, videos a
 - Convert MB to GB when the value is over 1024 MB, and show each metric as `used / limit (percent)`.
 - Flag any metric at **80% or more** of its limit, and say when the current billing period resets.
 - For history, show a short table (period, bandwidth) and note the trend. A rough projection for the current period is fine if you label it as an estimate.
-- If the subscription isn't active, say so. Video and player tools won't work until it is renewed at https://app.satoplayer.com.
+- If the subscription isn't active, say so. Video and player tools won't work until it is renewed in the Sato dashboard.
 - These tools only read data. They need no write access and no active subscription.

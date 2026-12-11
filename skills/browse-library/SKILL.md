@@ -39,4 +39,4 @@ description: Find and look up Sato Player videos and players, such as searching 
   1. Call `get_player` for each player.
   2. Match its source URLs against the video's `playback_url`, `hls_url` and `transcoded_urls`.
 
-These tools only read data. Video and player tools need an active subscription. If that's the problem, point the user to https://app.satoplayer.com.
+These tools only read data. Video and player tools need an active subscription. If that's the problem, point the user to the Sato dashboard.

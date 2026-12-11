@@ -13,7 +13,7 @@ Call `get_player` (or `list_players`) and read `version`. If it's empty, the pla
 
 ## Pin
 
-1. Ask for the exact version, for example `1.1.43`. You can't list available versions, so don't invent one. If the user doesn't know, point them to the player settings in the Sato dashboard at https://app.satoplayer.com.
+1. Ask for the exact version, for example `1.1.43`. You can't list available versions, so don't invent one. If the user doesn't know, point them to the player settings in the Sato dashboard.
 2. Call `set_player_version` with `player_id` and `version`.
 3. Confirm with `get_player`.
 
