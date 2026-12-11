@@ -62,6 +62,10 @@ The server is also listed in the [Official MCP Registry](https://registry.modelc
 - Privacy policy: https://satoplayer.com/privacy-policy
 - Terms: https://satoplayer.com/terms-of-service
 
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for what changed in each version.
+
 ## License
 
 MIT
