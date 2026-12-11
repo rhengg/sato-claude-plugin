@@ -51,6 +51,10 @@ Delete and remove tools are marked destructive, so Claude asks you before runnin
 - A Sato account. Video and player tools need an active subscription. Usage tools always work.
 - Captions and adaptive streaming depend on your plan.
 
+## MCP Registry
+
+The server is also listed in the [Official MCP Registry](https://registry.modelcontextprotocol.io) as `com.satoplayer/sato` ([rhengg/sato-mcp](https://github.com/rhengg/sato-mcp)).
+
 ## Support
 
 - Docs: https://www.satoplayer.com/documentation/connecting-sato-player-to-your-ai-assistant
